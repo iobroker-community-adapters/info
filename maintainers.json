@@ -42,7 +42,7 @@
     "ioBroker.rpi2": ["Garfonso"],
     "ioBroker.shelly": ["mcm1957", "klein0r"],
     "ioBroker.sma-em": ["pdbjjens"],
-    "ioBroker.smartcontrol": ["oelison"],
+    "ioBroker.smartcontrol": ["GermanBluefox"],
     "ioBroker.snmp": ["GermanBluefox"],
     "ioBroker.spotify-premium": ["aruttkamp"],
     "ioBroker.statistics": ["klein0r"],
