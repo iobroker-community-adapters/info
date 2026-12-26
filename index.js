@@ -12,7 +12,7 @@ if (process.argv.indexOf('--update-readme') > -1) {
 
     const githubToken = process.env.GITHUB_TOKEN;
 
-    Promise.all([utils.collectCommunityRepos(), utils.getBetaRepository(), utils.getInstallStats()])
+    Promise.all([utils.collectCommunityRepos(githubToken), utils.getBetaRepository(), utils.getInstallStats()])
         .then(async values => {
             const [adapterList, betaRepo, installStats] = values;
 
