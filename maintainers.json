@@ -10,6 +10,7 @@
     "ioBroker.envertech-pv": ["mcm1957"],
     "ioBroker.fakeroku": ["krobipd"],
     "ioBroker.fhem": ["Apollon77"],
+    "ioBroker.feiertage": ["Schimi1983"],
     "ioBroker.fitbit-api": ["Garfonso"],
     "ioBroker.frontier_silicon": ["pdbjjens"],
     "ioBroker.fronius": ["nkleber78", "mcm1957"],
